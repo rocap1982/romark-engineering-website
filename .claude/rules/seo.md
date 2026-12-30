@@ -17,7 +17,7 @@ Rob, 22/11/2026: improving Google ranking is one of the site's main objectives. 
 - **Filename**: lowercase, hyphens, describes the photo in search terms: `<process>-<material>-<part>.jpg`, e.g. `cnc-milled-stainless-steel-slotted-blocks.jpg`. No camera names (`IMG_4961`), no stuffing (no "essex" in every filename).
 - **Alt text**: one plain sentence saying what the photo shows: process, material, part, and the machine where known and true. Location at most once per page.
 - **Size**: 1600 px long edge, JPEG quality 80, EXIF (incl. GPS) stripped.
-- **After adding a photo**: run `npm run images`, and show it with `src/components/Photo.astro`.
+- **After adding a photo**: run `npm run images` (replacing a photo: `npm run images -- <filename>`, or phones keep the old one), and show it with `src/components/Photo.astro`.
 - **Evidence only**: material, machine and process come from Rob or a document, never guessed. If not known, leave it out of the filename and alt text.
 
 Follow Google's own guidance (Search Central: image SEO, helpful content). Write for people first.
