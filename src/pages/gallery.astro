@@ -2,21 +2,53 @@
 import Layout from '../layouts/Layout.astro';
 import Hero from '../components/Hero.astro';
 import Photo from '../components/Photo.astro';
+import services from '../data/services.json';
 
-const galleryImages = [
+type WorkPhoto = { src: string; alt: string };
+
+// The Gallery shows every photo on the service pages, once each. Add a photo to a
+// service's `gallery` in services.json and it appears here too.
+const galleryOf = (slug: string): WorkPhoto[] => services.find((s) => s.slug === slug)?.gallery ?? [];
+const isTurned = (p: WorkPhoto) => /\/turned-/.test(p.src);
+const machined = [...galleryOf('milling'), ...galleryOf('cnc-machining'), ...galleryOf('turning')];
+
+// Photos that are not on a service page
+const fabricationExtras: WorkPhoto[] = [
+  { src: '/images/gallery-kitchen-pod.jpg', alt: 'Kitchen pod with hob and oven fitted in a campervan' },
+  { src: '/images/gallery-cooker-unit.jpg', alt: 'Slide-out cooker unit fitted in the back of a van' },
+  { src: '/images/gallery-aluminium-panels.jpg', alt: 'Black folded panels with fixing holes' },
+  { src: '/images/gallery-surface-finish.jpg', alt: 'Close-up of a dark hexagon-textured surface' },
+];
+const millingExtras: WorkPhoto[] = [
+  { src: '/images/machining/cnc-milled-stainless-steel-blocks-and-plate.jpg', alt: 'CNC milled stainless steel blocks and profiled plate, machined on our XYZ 710' },
+];
+const workshop: WorkPhoto[] = [
   { src: '/images/warehouse-welder.jpg', alt: 'Fabrication work on the welding table at our Essex workshop' },
   { src: '/images/warehouse-press-brake.jpg', alt: 'Sparks from metalwork on the welding table' },
   { src: '/images/warehouse-workshop.jpg', alt: 'Working on a fabrication clamped to the welding table' },
-  { src: '/images/gallery-kitchen-pod.jpg', alt: 'Bespoke stainless steel kitchen pod fabrication' },
-  { src: '/images/gallery-cooker-unit.jpg', alt: 'Fabricated rear cooker unit assembly' },
-  { src: '/images/gallery-aluminium-panels.jpg', alt: 'Aluminium panel fabrication and finishing' },
-  { src: '/images/work/fabricated-segmented-sheet-metal-canopy-scalloped-edge.jpg', alt: 'Segmented sheet metal canopy with a scalloped edge on trestles in the workshop' },
-  { src: '/images/work/fabricated-curved-counter-unit-brushed-finish.jpg', alt: 'Fabricated curved counter unit with a brushed finish' },
-  { src: '/images/work/fabricated-curved-counter-unit-front-view.jpg', alt: 'Front view of a fabricated curved counter unit with shelving' },
-  { src: '/images/machining/cnc-milled-stainless-steel-slotted-blocks.jpg', alt: 'CNC milled stainless steel blocks with bores and slots, machined on our XYZ 710' },
-  { src: '/images/machining/cnc-milled-stainless-steel-blocks-and-plate.jpg', alt: 'CNC milled stainless steel blocks and profiled plate, machined on our XYZ 710' },
-  { src: '/images/machining/cnc-milled-stainless-steel-parts-inspection.jpg', alt: 'CNC milled stainless steel parts on the granite inspection table after machining on our XYZ 710' },
-  { src: '/images/gallery-surface-finish.jpg', alt: 'Quality surface finish on machined component' },
+];
+
+// Strongest photos first; the rest follow in service-page order
+const lead = [
+  'fabricated-curved-counter-unit-brushed', 'welded-metal-dome-frame', 'fabricated-segmented-sheet-metal-canopy',
+  'cnc-machined-fork-lever-keyway', 'cnc-milled-aluminium-mounting-plates', 'cnc-milled-slotted-block-knurled',
+  'cnc-milled-aluminium-pivot-block.', 'cnc-milled-plate-tapped', 'cnc-milled-aluminium-double-lug',
+];
+const rank = (p: WorkPhoto) => {
+  const n = lead.findIndex((name) => p.src.includes(name));
+  return n < 0 ? lead.length : n;
+};
+const tidy = (photos: WorkPhoto[]) =>
+  [...new Map(photos.map((p) => [p.src, p])).values()].sort((a, b) => rank(a) - rank(b));
+
+const groups: { id: string; name: string; href?: string; photos: WorkPhoto[] }[] = [
+  { id: 'fabrication', name: 'Fabrication & Welding', href: '/fabrication-and-welding/', photos: tidy([...galleryOf('fabrication-and-welding'), ...fabricationExtras]) },
+  { id: 'milling', name: 'Milling', href: '/milling/', photos: tidy([...machined.filter((p) => !isTurned(p)), ...millingExtras]) },
+  { id: 'turning', name: 'Turning', href: '/turning/', photos: tidy(machined.filter(isTurned)) },
+  { id: 'laser', name: 'Laser Profiling', href: '/laser-profiling/', photos: tidy(galleryOf('laser-profiling')) },
+  { id: 'folding', name: 'Folding & Pressing', href: '/folding-pressing/', photos: tidy(galleryOf('folding-pressing')) },
+  { id: 'cad', name: 'CAD & 3D Scanning', href: '/cad/', photos: tidy(galleryOf('cad')) },
+  { id: 'workshop', name: 'In the Workshop', photos: workshop },
 ];
 ---
 
@@ -38,38 +70,86 @@ const galleryImages = [
   <!-- Gallery Grid -->
   <section class="py-(--spacing-section) bg-romark-white">
     <div class="max-w-7xl mx-auto px-4">
-      <div class="text-center mb-14">
+      <div class="text-center mb-10">
         <div class="w-16 h-1 bg-romark-orange mx-auto mb-4"></div>
         <h2 class="text-3xl md:text-4xl font-heading font-bold text-romark-blue-dark mb-4">
           Our Work
         </h2>
         <p class="text-romark-gray-500 max-w-2xl mx-auto text-lg">
-          From precision CNC components to bespoke fabrication and welding — see what we can do.
+          Choose a process, or scroll through everything. Select a photo to see it full size.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {galleryImages.map((image) => (
-          <div class="group relative overflow-hidden rounded-lg bg-romark-light border border-romark-gray-100">
-            <div class="aspect-[4/3] overflow-hidden">
-              <Photo
-                sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw"
-                src={image.src}
-                alt={image.alt}
-                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                loading="lazy"
-              />
-            </div>
-            <div class="absolute inset-0 bg-gradient-to-t from-romark-blue-dark/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-              <div class="absolute bottom-0 left-0 right-0 p-4">
-                <p class="text-white text-sm font-semibold">{image.alt}</p>
-              </div>
-            </div>
-          </div>
+      <nav aria-label="Gallery sections" class="flex flex-wrap justify-center gap-3 mb-14">
+        {groups.map((group) => (
+          <a
+            href={`#${group.id}`}
+            class="px-4 py-2.5 rounded border border-romark-gray-300 text-romark-blue-dark font-semibold text-sm hover:border-romark-orange hover:text-romark-orange-dark transition-colors"
+          >
+            {group.name}
+          </a>
         ))}
-      </div>
+      </nav>
+
+      {groups.map((group) => (
+        <div id={group.id} class="scroll-mt-32 mb-16 last:mb-0">
+          <div class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 mb-5">
+            <h3 class="text-2xl font-heading font-bold text-romark-blue-dark">{group.name}</h3>
+            {group.href && (
+              <a href={group.href} class="text-romark-blue-dark font-semibold underline hover:text-romark-orange-dark">
+                {group.name} service
+              </a>
+            )}
+          </div>
+          <div class="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-6">
+            {group.photos.map((photo) => (
+              <a
+                href={photo.src}
+                data-full
+                class="block aspect-[4/3] overflow-hidden rounded-lg bg-romark-light border border-romark-gray-100"
+              >
+                <Photo
+                  sizes="(min-width: 1024px) 400px, 50vw"
+                  src={photo.src}
+                  alt={photo.alt}
+                  class="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                  loading="lazy"
+                />
+              </a>
+            ))}
+          </div>
+        </div>
+      ))}
     </div>
   </section>
+
+  <dialog id="photo-viewer" aria-label="Photo" class="m-auto bg-transparent p-4 max-w-full max-h-full backdrop:bg-black/85">
+    <img alt="" class="block max-w-full max-h-[80vh] mx-auto rounded" />
+    <p class="text-white text-center mt-3"></p>
+    <form method="dialog" class="text-center mt-3">
+      <button class="px-6 py-2.5 bg-romark-orange text-white font-semibold rounded">Close</button>
+    </form>
+  </dialog>
+
+  <script>
+    const viewer = document.querySelector<HTMLDialogElement>('#photo-viewer')!;
+    const full = viewer.querySelector('img')!;
+    const caption = viewer.querySelector('p')!;
+    document.querySelectorAll<HTMLAnchorElement>('a[data-full]').forEach((link) => {
+      link.addEventListener('click', (event) => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+        event.preventDefault();
+        const alt = link.querySelector('img')?.alt ?? '';
+        full.src = link.href;
+        full.alt = alt;
+        caption.textContent = alt;
+        viewer.showModal();
+      });
+    });
+    viewer.addEventListener('click', (event) => {
+      if (event.target === viewer) viewer.close();
+    });
+  </script>
 
   <!-- CTA -->
   <section class="py-(--spacing-section) bg-romark-light">
