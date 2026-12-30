@@ -1,7 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Hero from '../components/Hero.astro';
-import Photo from '../components/Photo.astro';
 import equipmentData from '../data/equipment.json';
 
 const jsonLd = {
@@ -21,18 +20,6 @@ const jsonLd = {
       }))
     );
   })(),
-};
-
-// Work photos shown under a category's table (Rob, 22/11/2026: stainless, milled on the XYZ 710)
-const categoryPhotos: Record<string, { caption: string; photos: { src: string; alt: string }[] }> = {
-  'CNC & Machining': {
-    caption: 'Stainless steel parts milled on our XYZ 710',
-    photos: [
-      { src: '/images/machining/cnc-milled-stainless-steel-slotted-blocks.jpg', alt: 'CNC milled stainless steel blocks with bores and slots, machined on our XYZ 710' },
-      { src: '/images/machining/cnc-milled-stainless-steel-blocks-and-plate.jpg', alt: 'CNC milled stainless steel blocks and profiled plate, machined on our XYZ 710' },
-      { src: '/images/machining/cnc-milled-stainless-steel-parts-inspection.jpg', alt: 'CNC milled stainless steel parts on the granite inspection table after machining on our XYZ 710' },
-    ],
-  },
 };
 ---
 
@@ -109,25 +96,6 @@ const categoryPhotos: Record<string, { caption: string; photos: { src: string; a
                 </div>
               ))}
             </div>
-
-            {categoryPhotos[category.category] && (
-              <div class="mt-6">
-                <p class="text-romark-gray-500 text-sm font-semibold mb-3">{categoryPhotos[category.category].caption}</p>
-                <div class="grid grid-cols-3 gap-2 md:gap-4">
-                  {categoryPhotos[category.category].photos.map((photo) => (
-                    <figure class="overflow-hidden rounded-lg bg-white shadow-sm">
-                      <Photo sizes="33vw"
-                        src={photo.src}
-                        alt={photo.alt}
-                        loading="lazy"
-                        decoding="async"
-                        class="w-full aspect-square object-cover"
-                      />
-                    </figure>
-                  ))}
-                </div>
-              </div>
-            )}
           </div>
         ))}
       </div>

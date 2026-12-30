@@ -30,7 +30,7 @@ Array of service objects. Each service has:
 | materials         | string[]   | yes      | May be empty (e.g. CAD)           |
 | equipment         | string[]   | yes      | Equipment names or software tools  |
 | industries        | string[]   | yes      | Target industry identifiers        |
-| image             | string     | yes      | Path under `/images/services/`     |
+| image             | string     | yes      | Path under `/images/`; own photos, no stock |
 | metaTitle         | string     | yes      | SEO page title                     |
 | metaDescription   | string     | yes      | SEO meta description               |
 | order             | number     | yes      | Display order (1-based, unique)    |

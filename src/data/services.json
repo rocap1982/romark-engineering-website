@@ -137,11 +137,16 @@
       "power generation",
       "architectural"
     ],
-    "image": "/images/services/fabrication-and-welding.jpg",
+    "image": "/images/warehouse-welder.jpg",
+    "imageAlt": "Fabrication work on the welding table at our Essex workshop",
     "metaTitle": "Fabrication & Sheet Metal Welding | Romark Engineering Essex",
     "metaDescription": "Fabrication and sheet metal welding in Essex. TIG, MIG and spot welding of steel, stainless and aluminium. BS EN 1090 certified. Get a free quote.",
     "order": 3,
     "gallery": [
+      {
+        "src": "/images/work/fabricated-segmented-sheet-metal-canopy-scalloped-edge.jpg",
+        "alt": "Segmented sheet metal canopy with a scalloped edge on trestles in the workshop"
+      },
       {
         "src": "/images/work/fabricated-long-folded-sheet-metal-covers.jpg",
         "alt": "Long folded sheet metal covers assembled on the welding table"
@@ -219,7 +224,8 @@
       "power generation",
       "architectural"
     ],
-    "image": "/images/services/cnc-machining.jpg",
+    "image": "/images/machining/cnc-machined-fork-lever-keyway-bore.jpg",
+    "imageAlt": "CNC machined fork lever with a keyway cut in the bore",
     "metaTitle": "CNC Machining Services | Romark Engineering Essex",
     "metaDescription": "Precision CNC machining in Essex: CNC milling on XYZ and DMG Mori machining centres, CNC turning through our sister company RJ Waller. Free quotes.",
     "order": 4,
@@ -322,7 +328,8 @@
       "power generation",
       "architectural"
     ],
-    "image": "/images/services/milling.jpg",
+    "image": "/images/machining/cnc-milling-with-flood-coolant.jpg",
+    "imageAlt": "CNC milling a part under flood coolant",
     "metaTitle": "Milling Services | Romark Engineering Essex",
     "metaDescription": "Precision milling services in Essex. CNC and manual milling on XYZ VMCs and Bridgeport mills. ISO 9001 certified. Get a free quote.",
     "order": 5,
@@ -338,6 +345,70 @@
       {
         "src": "/images/machining/cnc-milled-stainless-steel-parts-inspection.jpg",
         "alt": "CNC milled stainless steel parts on the granite inspection table after machining on our XYZ 710"
+      },
+      {
+        "src": "/images/machining/cnc-milled-slotted-block-knurled-disc-test-fit.jpg",
+        "alt": "CNC milled block with a keyhole slot, with a knurled disc seated in the bore"
+      },
+      {
+        "src": "/images/machining/cnc-milled-slotted-block-in-machine.jpg",
+        "alt": "CNC milled slotted block with a knurled disc in the slot, still in the milling machine"
+      },
+      {
+        "src": "/images/machining/cnc-milled-plate-tapped-bosses-countersunk-holes.jpg",
+        "alt": "CNC milled plate with raised tapped bosses, countersunk holes and half-round grooves"
+      },
+      {
+        "src": "/images/machining/cnc-milled-plates-tapped-bosses-set-of-three.jpg",
+        "alt": "Three CNC milled plates with tapped bosses, countersunk holes and half-round grooves"
+      },
+      {
+        "src": "/images/machining/cnc-machined-fork-levers-and-slotted-plates.jpg",
+        "alt": "Four CNC machined fork levers and two milled slotted plates"
+      },
+      {
+        "src": "/images/machining/cnc-machined-fork-lever-keyway-bore.jpg",
+        "alt": "CNC machined fork lever with a keyway cut in the bore"
+      },
+      {
+        "src": "/images/machining/cnc-milled-slotted-plates-and-fork-levers.jpg",
+        "alt": "CNC milled slotted plates in front of machined fork levers"
+      },
+      {
+        "src": "/images/machining/cnc-milling-with-flood-coolant.jpg",
+        "alt": "CNC milling a part under flood coolant"
+      },
+      {
+        "src": "/images/machining/machined-slotted-tubes-and-flanged-sleeves.jpg",
+        "alt": "Machined slotted tubes and flanged sleeves"
+      },
+      {
+        "src": "/images/machining/turned-and-milled-clevis-fork-sleeves-studs.jpg",
+        "alt": "Turned and milled clevis fork, sleeves and threaded studs, some with machined flats"
+      },
+      {
+        "src": "/images/machining/cnc-milled-aluminium-clevis-brackets.jpg",
+        "alt": "Pair of CNC milled aluminium clevis brackets"
+      },
+      {
+        "src": "/images/machining/cnc-milled-aluminium-pivot-block.jpg",
+        "alt": "CNC milled aluminium pivot block with counterbored holes and pocket"
+      },
+      {
+        "src": "/images/machining/cnc-milled-aluminium-angled-block.jpg",
+        "alt": "CNC milled aluminium angled mounting block with two reamed bores"
+      },
+      {
+        "src": "/images/machining/turned-aluminium-flanged-boss.jpg",
+        "alt": "CNC turned aluminium flanged boss with milled slot"
+      },
+      {
+        "src": "/images/machining/turned-aluminium-bushes-batch.jpg",
+        "alt": "Production batch of CNC turned aluminium bushes with cross-drilled and tapped holes"
+      },
+      {
+        "src": "/images/machining/turned-stainless-steel-clevis-studs.jpg",
+        "alt": "CNC turned stainless steel clevis forks, sleeve and threaded studs"
       }
     ],
     "parent": "cnc-machining"
@@ -378,7 +449,8 @@
       "power generation",
       "architectural"
     ],
-    "image": "/images/services/turning.jpg",
+    "image": "/images/machining/turned-aluminium-bushes-batch.jpg",
+    "imageAlt": "Production batch of CNC turned aluminium bushes with cross-drilled and tapped holes",
     "metaTitle": "CNC Turning Services Essex | Romark & RJ Waller Engineering",
     "metaDescription": "CNC turning in Essex through our sister company RJ Waller Engineering: seven CNC lathes including a Star sliding-head. Prototypes to production.",
     "order": 6,

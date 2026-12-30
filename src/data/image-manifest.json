@@ -39,6 +39,22 @@
       960
     ]
   },
+  "/images/machining/cnc-machined-fork-lever-keyway-bore.jpg": {
+    "width": 1169,
+    "height": 1169,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-machined-fork-levers-and-slotted-plates.jpg": {
+    "width": 1600,
+    "height": 1233,
+    "variants": [
+      480,
+      960
+    ]
+  },
   "/images/machining/cnc-milled-aluminium-angled-block.jpg": {
     "width": 1512,
     "height": 1411,
@@ -126,6 +142,46 @@
       480
     ]
   },
+  "/images/machining/cnc-milled-plate-tapped-bosses-countersunk-holes.jpg": {
+    "width": 1139,
+    "height": 1068,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-plates-tapped-bosses-set-of-three.jpg": {
+    "width": 1600,
+    "height": 909,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-slotted-block-in-machine.jpg": {
+    "width": 1288,
+    "height": 1288,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-slotted-block-knurled-disc-test-fit.jpg": {
+    "width": 1372,
+    "height": 1372,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-slotted-plates-and-fork-levers.jpg": {
+    "width": 1600,
+    "height": 1107,
+    "variants": [
+      480,
+      960
+    ]
+  },
   "/images/machining/cnc-milled-stainless-steel-blocks-and-plate.jpg": {
     "width": 1600,
     "height": 1200,
@@ -158,6 +214,22 @@
       960
     ]
   },
+  "/images/machining/cnc-milling-with-flood-coolant.jpg": {
+    "width": 1600,
+    "height": 1364,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/machined-slotted-tubes-and-flanged-sleeves.jpg": {
+    "width": 1600,
+    "height": 1106,
+    "variants": [
+      480,
+      960
+    ]
+  },
   "/images/machining/turned-aluminium-bushes-batch.jpg": {
     "width": 1600,
     "height": 900,
@@ -174,65 +246,16 @@
       960
     ]
   },
+  "/images/machining/turned-and-milled-clevis-fork-sleeves-studs.jpg": {
+    "width": 586,
+    "height": 1600,
+    "variants": [
+      480
+    ]
+  },
   "/images/machining/turned-stainless-steel-clevis-studs.jpg": {
     "width": 1600,
     "height": 676,
-    "variants": [
-      480,
-      960
-    ]
-  },
-  "/images/services/cnc-machining-2.jpg": {
-    "width": 1000,
-    "height": 800,
-    "variants": [
-      480,
-      960
-    ]
-  },
-  "/images/services/cnc-machining.jpg": {
-    "width": 1000,
-    "height": 800,
-    "variants": [
-      480,
-      960
-    ]
-  },
-  "/images/services/fabrication-and-welding.jpg": {
-    "width": 1000,
-    "height": 800,
-    "variants": [
-      480,
-      960
-    ]
-  },
-  "/images/services/milling-2.jpg": {
-    "width": 1000,
-    "height": 800,
-    "variants": [
-      480,
-      960
-    ]
-  },
-  "/images/services/milling.jpg": {
-    "width": 1000,
-    "height": 800,
-    "variants": [
-      480,
-      960
-    ]
-  },
-  "/images/services/turning-2.jpg": {
-    "width": 1000,
-    "height": 800,
-    "variants": [
-      480,
-      960
-    ]
-  },
-  "/images/services/turning.jpg": {
-    "width": 1000,
-    "height": 800,
     "variants": [
       480,
       960
@@ -320,6 +343,14 @@
   "/images/work/fabricated-louvre-panels-stacked.jpg": {
     "width": 1600,
     "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/fabricated-segmented-sheet-metal-canopy-scalloped-edge.jpg": {
+    "width": 1600,
+    "height": 813,
     "variants": [
       480,
       960
