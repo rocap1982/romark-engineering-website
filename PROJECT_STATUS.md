@@ -39,7 +39,7 @@ This file is the **fastest way to resume work** with minimal context.
 - **Old site archived 04/11/2026**: `archive/engineeringessex-2026-11-04/` (35 pages, 112 images, `report.md` findings, `redirect-map.csv` awaiting new paths); tool: `scripts/archive-site.py`
 - **Original WordPress site** (engineeringessex.co.uk): 35 pages (9 service, 6 core, ~20 SEO landing), good SEO rankings (#2 for several location-targeted keywords), Dec 2024: 12,212 impressions, 74 clicks, 215 sessions
 
-- **Photo update 30/12/2026 (on branch, awaiting Rob's approval)**: 16 machined-part photos on the Milling page, sheet metal canopy on Fabrication & Welding and Gallery, welded dome frame on Fabrication & Welding, all seven stock photos removed from the site, XYZ 710 parts moved from Equipment to Gallery, three mislabelled Gallery photos corrected
+- **Photo update 30/12/2026 (on branch, awaiting Rob's approval)**: 16 machined-part photos on the Milling page, sheet metal canopy on Fabrication & Welding and Gallery, welded dome frame on Fabrication & Welding, laser etched panel on Laser Profiling (Philip Morris crest: check with Rob before going live), all seven stock photos removed from the site, XYZ 710 parts moved from Equipment to Gallery, three mislabelled Gallery photos corrected
 
 ### What's Next
 
