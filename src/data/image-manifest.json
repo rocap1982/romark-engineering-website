@@ -190,6 +190,14 @@
       960
     ]
   },
+  "/images/machining/cnc-milled-ring-bracket-large-bore.jpg": {
+    "width": 1281,
+    "height": 1532,
+    "variants": [
+      480,
+      960
+    ]
+  },
   "/images/machining/cnc-milled-slotted-block-in-machine.jpg": {
     "width": 1081,
     "height": 1082,
@@ -201,6 +209,14 @@
   "/images/machining/cnc-milled-slotted-block-knurled-disc-test-fit.jpg": {
     "width": 1372,
     "height": 1372,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-slotted-blocks-tongue-and-groove.jpg": {
+    "width": 971,
+    "height": 1245,
     "variants": [
       480,
       960
@@ -318,6 +334,28 @@
       960
     ]
   },
+  "/images/machining/turned-metal-part-machined-flats.jpg": {
+    "width": 590,
+    "height": 876,
+    "variants": [
+      480
+    ]
+  },
+  "/images/machining/turned-metal-part-square-socket.jpg": {
+    "width": 689,
+    "height": 835,
+    "variants": [
+      480
+    ]
+  },
+  "/images/machining/turned-shaft-with-conical-flanges.jpg": {
+    "width": 1244,
+    "height": 1172,
+    "variants": [
+      480,
+      960
+    ]
+  },
   "/images/machining/turned-stainless-steel-clevis-studs.jpg": {
     "width": 1600,
     "height": 676,
@@ -358,12 +396,43 @@
       960
     ]
   },
+  "/images/work/brushed-metal-plates-slots-marked-part-numbers.jpg": {
+    "width": 1600,
+    "height": 1003,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/brushed-metal-triangular-plate-slot-marked-part-number.jpg": {
+    "width": 1600,
+    "height": 1019,
+    "variants": [
+      480,
+      960
+    ]
+  },
   "/images/work/cad-3d-model-fabricated-assembly.jpg": {
     "width": 1200,
     "height": 1600,
     "variants": [
       480,
       960
+    ]
+  },
+  "/images/work/decorative-profile-cut-metal-panel-edge-detail.jpg": {
+    "width": 1271,
+    "height": 1600,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/decorative-profile-cut-metal-panel-scroll-pattern.jpg": {
+    "width": 819,
+    "height": 1600,
+    "variants": [
+      480
     ]
   },
   "/images/work/fabricated-curved-counter-unit-brushed-finish.jpg": {
@@ -429,6 +498,30 @@
       960
     ]
   },
+  "/images/work/fabricated-wheeled-stand-lead-screw.jpg": {
+    "width": 1341,
+    "height": 1290,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/fabricated-wheeled-stand-ring-brackets.jpg": {
+    "width": 1155,
+    "height": 1600,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/folded-metal-brackets-slotted-plates-batch.jpg": {
+    "width": 1600,
+    "height": 1422,
+    "variants": [
+      480,
+      960
+    ]
+  },
   "/images/work/folded-sheet-metal-bracket-assembly.jpg": {
     "width": 1165,
     "height": 1600,
@@ -488,6 +581,54 @@
   "/images/work/laser-etched-brushed-metal-panel-company-crest.jpg": {
     "width": 1580,
     "height": 1327,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/metal-enclosure-hinged-solar-panel-lid-closed.jpg": {
+    "width": 1600,
+    "height": 578,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/metal-enclosure-hinged-solar-panel-lid-open.jpg": {
+    "width": 1600,
+    "height": 943,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/metal-enclosure-solar-panel-lid-hinges.jpg": {
+    "width": 1600,
+    "height": 942,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/painted-sheet-metal-support-frame-front.jpg": {
+    "width": 1253,
+    "height": 1446,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/painted-sheet-metal-support-frame-side.jpg": {
+    "width": 1600,
+    "height": 1472,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/painted-sheet-metal-support-frame-top.jpg": {
+    "width": 1333,
+    "height": 1600,
     "variants": [
       480,
       960

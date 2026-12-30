@@ -36,6 +36,22 @@
     "imageAlt": "ROAM Systems cut and engraved metal plaques",
     "gallery": [
       {
+        "src": "/images/work/decorative-profile-cut-metal-panel-scroll-pattern.jpg",
+        "alt": "Tall decorative metal panel, profile cut with rows of scrolls and arrows"
+      },
+      {
+        "src": "/images/work/decorative-profile-cut-metal-panel-edge-detail.jpg",
+        "alt": "Close-up of the cut edges on a thick decorative metal panel"
+      },
+      {
+        "src": "/images/work/brushed-metal-plates-slots-marked-part-numbers.jpg",
+        "alt": "Brushed metal plates with rounded ends, slots and marked part numbers"
+      },
+      {
+        "src": "/images/work/brushed-metal-triangular-plate-slot-marked-part-number.jpg",
+        "alt": "Triangular brushed metal plate with a slot and a marked part number"
+      },
+      {
         "src": "/images/work/roam-systems-cut-engraved-plaques.jpg",
         "alt": "ROAM Systems cut and engraved metal plaques"
       },
@@ -90,6 +106,10 @@
     "order": 2,
     "imageAlt": "Long tapered folded angle section with a copper-coloured finish",
     "gallery": [
+      {
+        "src": "/images/work/folded-metal-brackets-slotted-plates-batch.jpg",
+        "alt": "Large batch of folded metal brackets with slotted plates, stacked in a tub"
+      },
       {
         "src": "/images/work/folded-sheet-metal-tray-curved-edges.jpg",
         "alt": "Folded sheet metal tray with angled corners and curved top edges"
@@ -159,6 +179,38 @@
     "metaDescription": "Fabrication and sheet metal welding in Essex. TIG, MIG and spot welding of steel, stainless and aluminium. BS EN 1090 certified. Get a free quote.",
     "order": 3,
     "gallery": [
+      {
+        "src": "/images/work/fabricated-wheeled-stand-ring-brackets.jpg",
+        "alt": "Blue fabricated stand on wheels, holding two machined ring brackets on a cross bar"
+      },
+      {
+        "src": "/images/work/fabricated-wheeled-stand-lead-screw.jpg",
+        "alt": "Lead screw, knurled nut and support plate on a blue fabricated stand"
+      },
+      {
+        "src": "/images/work/metal-enclosure-hinged-solar-panel-lid-open.jpg",
+        "alt": "Fabricated metal enclosure with its solar panel lid open on gas struts"
+      },
+      {
+        "src": "/images/work/metal-enclosure-hinged-solar-panel-lid-closed.jpg",
+        "alt": "Fabricated metal enclosure with the solar panel lid closed, showing the front catches"
+      },
+      {
+        "src": "/images/work/metal-enclosure-solar-panel-lid-hinges.jpg",
+        "alt": "Hinge side of a fabricated metal enclosure with a solar panel lid"
+      },
+      {
+        "src": "/images/work/painted-sheet-metal-support-frame-front.jpg",
+        "alt": "Front of a cream-painted sheet metal support frame with springs and slotted channels"
+      },
+      {
+        "src": "/images/work/painted-sheet-metal-support-frame-side.jpg",
+        "alt": "Side of a cream-painted sheet metal support frame with bolted corner plates"
+      },
+      {
+        "src": "/images/work/painted-sheet-metal-support-frame-top.jpg",
+        "alt": "Cream-painted sheet metal support frame seen from above"
+      },
       {
         "src": "/images/work/welded-pipe-assembly-metal-bellows.jpg",
         "alt": "Close-up of a welded pipe assembly with metal bellows and a bolted flange, held in a fixture"
@@ -370,6 +422,26 @@
     "metaDescription": "Precision milling services in Essex. CNC and manual milling on XYZ VMCs and Bridgeport mills. ISO 9001 certified. Get a free quote.",
     "order": 5,
     "gallery": [
+      {
+        "src": "/images/machining/turned-shaft-with-conical-flanges.jpg",
+        "alt": "Turned shaft assembly with two large conical flanges and a keyed end"
+      },
+      {
+        "src": "/images/machining/turned-metal-part-square-socket.jpg",
+        "alt": "Turned metal part with a square socket and relieved corners"
+      },
+      {
+        "src": "/images/machining/turned-metal-part-machined-flats.jpg",
+        "alt": "Turned metal part with a stepped shank and two machined flats"
+      },
+      {
+        "src": "/images/machining/cnc-milled-ring-bracket-large-bore.jpg",
+        "alt": "CNC milled ring bracket with a large bore, bolted to a cross bar"
+      },
+      {
+        "src": "/images/machining/cnc-milled-slotted-blocks-tongue-and-groove.jpg",
+        "alt": "Two CNC milled slotted blocks fitted together with a tongue and groove"
+      },
       {
         "src": "/images/machining/cnc-milled-curved-tapered-forms-pair.jpg",
         "alt": "Pair of CNC milled curved, tapered metal forms"
