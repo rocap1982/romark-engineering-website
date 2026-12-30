@@ -36,6 +36,10 @@
     "imageAlt": "ROAM Systems cut and engraved metal plaques",
     "gallery": [
       {
+        "src": "/images/work/marked-metal-angle-plate-with-handle.jpg",
+        "alt": "Metal angle plate with a marked degree scale and a folded handle"
+      },
+      {
         "src": "/images/work/decorative-profile-cut-metal-panel-scroll-pattern.jpg",
         "alt": "Tall decorative metal panel, profile cut with rows of scrolls and arrows"
       },
@@ -179,6 +183,30 @@
     "metaDescription": "Fabrication and sheet metal welding in Essex. TIG, MIG and spot welding of steel, stainless and aluminium. BS EN 1090 certified. Get a free quote.",
     "order": 3,
     "gallery": [
+      {
+        "src": "/images/work/black-fabricated-box-bolted-lid-flanged-pipe.jpg",
+        "alt": "Black fabricated metal box with a studded lid and a flanged pipe"
+      },
+      {
+        "src": "/images/work/black-fabricated-box-studs-welded-pipe-detail.jpg",
+        "alt": "Close-up of the studs and welded pipe flange on a black fabricated box"
+      },
+      {
+        "src": "/images/work/romark-nameplate-black-fabricated-box.jpg",
+        "alt": "Romark Engineering nameplate on a black fabricated box"
+      },
+      {
+        "src": "/images/work/welded-metal-bellows-with-flanges.jpg",
+        "alt": "Metal bellows with a flange at each end, showing the weld beads"
+      },
+      {
+        "src": "/images/work/fabricated-chequer-plate-tapered-cover.jpg",
+        "alt": "Tapered cover fabricated from chequer plate"
+      },
+      {
+        "src": "/images/work/welded-sheet-metal-enclosure-in-progress.jpg",
+        "alt": "Sheet metal enclosure with a window opening, part-way through welding"
+      },
       {
         "src": "/images/work/fabricated-wheeled-stand-ring-brackets.jpg",
         "alt": "Blue fabricated stand on wheels, holding two machined ring brackets on a cross bar"
@@ -422,6 +450,10 @@
     "metaDescription": "Precision milling services in Essex. CNC and manual milling on XYZ VMCs and Bridgeport mills. ISO 9001 certified. Get a free quote.",
     "order": 5,
     "gallery": [
+      {
+        "src": "/images/machining/machined-metal-plate-flange-seal-ring.jpg",
+        "alt": "Square metal plate with a machined bore and seal ring, screwed to a round flange"
+      },
       {
         "src": "/images/machining/turned-shaft-with-conical-flanges.jpg",
         "alt": "Turned shaft assembly with two large conical flanges and a keyed end"

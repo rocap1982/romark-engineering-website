@@ -42,7 +42,7 @@ This file is the **fastest way to resume work** with minimal context.
 - **Photo update 30/12/2026 (approved by Rob, live)**: 16 machined-part photos on the Milling page, sheet metal canopy on Fabrication & Welding and Gallery, welded dome frame on Fabrication & Welding, laser etched panel on Laser Profiling (Philip Morris crest: Rob approved including it, no NDA), all seven stock photos removed from the site, XYZ 710 parts moved from Equipment to Gallery, three mislabelled Gallery photos corrected
 - **More milled parts 30/12/2026 (approved by Rob, live)**: mounting plates and double-lug brackets, straightened and cleaned up, on Milling and CNC Machining, replacing one cluttered photo. New standing rule: clean up every photo Rob sends (`.claude/rules/seo.md`)
 - **Gallery rebuild 30/12/2026 (approved by Rob, live)**: all 58 work photos grouped by process with jump buttons and a full-size viewer, filled from the service galleries in `services.json`; 13 earlier photos straightened, cropped and brightened
-- **32 more photos 30/12/2026 (on branch, awaiting Rob's approval)**: 10 Milling, 3 Turning, 11 Fabrication, 4 Folding, 4 Laser; materials not known, so left out
+- **41 more photos 30/12/2026 (on branch, awaiting Rob's approval)**: 11 Milling, 3 Turning, 17 Fabrication, 4 Folding, 5 Laser, 1 Workshop; materials not known, so left out
 
 ### What's Next
 

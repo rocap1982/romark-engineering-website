@@ -302,6 +302,14 @@
       960
     ]
   },
+  "/images/machining/machined-metal-plate-flange-seal-ring.jpg": {
+    "width": 1114,
+    "height": 956,
+    "variants": [
+      480,
+      960
+    ]
+  },
   "/images/machining/machined-slotted-tubes-and-flanged-sleeves.jpg": {
     "width": 1600,
     "height": 1221,
@@ -396,6 +404,22 @@
       960
     ]
   },
+  "/images/work/black-fabricated-box-bolted-lid-flanged-pipe.jpg": {
+    "width": 1510,
+    "height": 1373,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/black-fabricated-box-studs-welded-pipe-detail.jpg": {
+    "width": 1600,
+    "height": 1120,
+    "variants": [
+      480,
+      960
+    ]
+  },
   "/images/work/brushed-metal-plates-slots-marked-part-numbers.jpg": {
     "width": 1600,
     "height": 1003,
@@ -433,6 +457,14 @@
     "height": 1600,
     "variants": [
       480
+    ]
+  },
+  "/images/work/fabricated-chequer-plate-tapered-cover.jpg": {
+    "width": 1125,
+    "height": 1600,
+    "variants": [
+      480,
+      960
     ]
   },
   "/images/work/fabricated-curved-counter-unit-brushed-finish.jpg": {
@@ -586,6 +618,14 @@
       960
     ]
   },
+  "/images/work/marked-metal-angle-plate-with-handle.jpg": {
+    "width": 1600,
+    "height": 748,
+    "variants": [
+      480,
+      960
+    ]
+  },
   "/images/work/metal-enclosure-hinged-solar-panel-lid-closed.jpg": {
     "width": 1600,
     "height": 578,
@@ -658,6 +698,14 @@
       960
     ]
   },
+  "/images/work/romark-nameplate-black-fabricated-box.jpg": {
+    "width": 1600,
+    "height": 988,
+    "variants": [
+      480,
+      960
+    ]
+  },
   "/images/work/slotted-interlocking-sheet-metal-fin-assembly-side-view.jpg": {
     "width": 1600,
     "height": 1200,
@@ -669,6 +717,14 @@
   "/images/work/slotted-interlocking-sheet-metal-fin-assembly.jpg": {
     "width": 1200,
     "height": 1600,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/tig-welding-metal-cylinder-workshop.jpg": {
+    "width": 1600,
+    "height": 1040,
     "variants": [
       480,
       960
@@ -698,6 +754,14 @@
       960
     ]
   },
+  "/images/work/welded-metal-bellows-with-flanges.jpg": {
+    "width": 1357,
+    "height": 1102,
+    "variants": [
+      480,
+      960
+    ]
+  },
   "/images/work/welded-metal-dome-frame-circular-base.jpg": {
     "width": 1597,
     "height": 1366,
@@ -717,6 +781,14 @@
   "/images/work/welded-pipe-assembly-metal-bellows.jpg": {
     "width": 1010,
     "height": 660,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/welded-sheet-metal-enclosure-in-progress.jpg": {
+    "width": 1512,
+    "height": 1401,
     "variants": [
       480,
       960
