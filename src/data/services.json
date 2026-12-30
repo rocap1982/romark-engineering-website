@@ -91,6 +91,18 @@
     "imageAlt": "Long tapered folded angle section with a copper-coloured finish",
     "gallery": [
       {
+        "src": "/images/work/folded-sheet-metal-tray-curved-edges.jpg",
+        "alt": "Folded sheet metal tray with angled corners and curved top edges"
+      },
+      {
+        "src": "/images/work/folded-sheet-metal-brackets-threaded-studs-batch.jpg",
+        "alt": "Batch of folded sheet metal brackets with large round holes and threaded studs"
+      },
+      {
+        "src": "/images/work/folded-sheet-metal-bracket-assembly.jpg",
+        "alt": "Folded sheet metal bracket assembly with a support tray and two uprights"
+      },
+      {
         "src": "/images/work/folded-tapered-angle-section.jpg",
         "alt": "Long tapered folded angle section with a copper-coloured finish"
       },
@@ -147,6 +159,18 @@
     "metaDescription": "Fabrication and sheet metal welding in Essex. TIG, MIG and spot welding of steel, stainless and aluminium. BS EN 1090 certified. Get a free quote.",
     "order": 3,
     "gallery": [
+      {
+        "src": "/images/work/welded-pipe-assembly-metal-bellows.jpg",
+        "alt": "Close-up of a welded pipe assembly with metal bellows and a bolted flange, held in a fixture"
+      },
+      {
+        "src": "/images/work/welded-pipe-assembly-bellows-in-fixture.jpg",
+        "alt": "Welded pipe assembly with bellows and flanges held in a fixture on the welding table"
+      },
+      {
+        "src": "/images/work/welded-cylindrical-fabrication-in-fixture.jpg",
+        "alt": "Welded cylindrical fabrication bolted into a fixture on the welding table"
+      },
       {
         "src": "/images/work/fabricated-segmented-sheet-metal-canopy-scalloped-edge.jpg",
         "alt": "Segmented sheet metal canopy with a scalloped edge on trestles in the workshop"
@@ -346,6 +370,38 @@
     "metaDescription": "Precision milling services in Essex. CNC and manual milling on XYZ VMCs and Bridgeport mills. ISO 9001 certified. Get a free quote.",
     "order": 5,
     "gallery": [
+      {
+        "src": "/images/machining/cnc-milled-curved-tapered-forms-pair.jpg",
+        "alt": "Pair of CNC milled curved, tapered metal forms"
+      },
+      {
+        "src": "/images/machining/cnc-milled-v-shaped-arm-counterbored-hole.jpg",
+        "alt": "CNC milled V-shaped arm with bored ends and a counterbored, threaded hole"
+      },
+      {
+        "src": "/images/machining/cnc-milled-pocketed-part-large-bore.jpg",
+        "alt": "CNC milled part with a deep pocket and a large bore"
+      },
+      {
+        "src": "/images/machining/cnc-milled-v-shaped-arms-and-bored-blocks.jpg",
+        "alt": "Two CNC milled V-shaped arms and two bored blocks, part way through machining from solid"
+      },
+      {
+        "src": "/images/machining/cnc-milled-v-shaped-arm-threaded-hole.jpg",
+        "alt": "Reverse side of a CNC milled V-shaped arm, showing the threaded hole"
+      },
+      {
+        "src": "/images/machining/cnc-milled-v-shaped-arm-part-machined.jpg",
+        "alt": "V-shaped arm part way through CNC milling from a solid block"
+      },
+      {
+        "src": "/images/machining/cnc-milled-angled-link-arms-pair.jpg",
+        "alt": "Pair of CNC milled angled link arms, each with two holes"
+      },
+      {
+        "src": "/images/machining/cnc-milled-curved-tapered-forms-end-faces.jpg",
+        "alt": "CNC milled curved, tapered forms showing their flat end faces"
+      },
       {
         "src": "/images/machining/cnc-milled-stainless-steel-bored-blocks-profiled-plate.jpg",
         "alt": "CNC milled stainless steel bored blocks and profiled plate from our XYZ 710"

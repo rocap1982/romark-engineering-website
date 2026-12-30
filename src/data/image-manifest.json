@@ -142,6 +142,30 @@
       960
     ]
   },
+  "/images/machining/cnc-milled-angled-link-arms-pair.jpg": {
+    "width": 1181,
+    "height": 1112,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-curved-tapered-forms-end-faces.jpg": {
+    "width": 1600,
+    "height": 802,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-curved-tapered-forms-pair.jpg": {
+    "width": 1600,
+    "height": 1037,
+    "variants": [
+      480,
+      960
+    ]
+  },
   "/images/machining/cnc-milled-plate-tapped-bosses-countersunk-holes.jpg": {
     "width": 1139,
     "height": 1028,
@@ -153,6 +177,14 @@
   "/images/machining/cnc-milled-plates-tapped-bosses-set-of-three.jpg": {
     "width": 1600,
     "height": 988,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-pocketed-part-large-bore.jpg": {
+    "width": 1308,
+    "height": 1504,
     "variants": [
       480,
       960
@@ -209,6 +241,38 @@
   "/images/machining/cnc-milled-stainless-steel-slotted-blocks.jpg": {
     "width": 1600,
     "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-v-shaped-arm-counterbored-hole.jpg": {
+    "width": 1409,
+    "height": 1293,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-v-shaped-arm-part-machined.jpg": {
+    "width": 1537,
+    "height": 1551,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-v-shaped-arm-threaded-hole.jpg": {
+    "width": 1257,
+    "height": 1600,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-v-shaped-arms-and-bored-blocks.jpg": {
+    "width": 1513,
+    "height": 1600,
     "variants": [
       480,
       960
@@ -365,8 +429,24 @@
       960
     ]
   },
+  "/images/work/folded-sheet-metal-bracket-assembly.jpg": {
+    "width": 1165,
+    "height": 1600,
+    "variants": [
+      480,
+      960
+    ]
+  },
   "/images/work/folded-sheet-metal-brackets-hole-pattern.jpg": {
     "width": 1250,
+    "height": 1600,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/folded-sheet-metal-brackets-threaded-studs-batch.jpg": {
+    "width": 1500,
     "height": 1600,
     "variants": [
       480,
@@ -376,6 +456,14 @@
   "/images/work/folded-sheet-metal-channel-brackets.jpg": {
     "width": 1125,
     "height": 1600,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/folded-sheet-metal-tray-curved-edges.jpg": {
+    "width": 1600,
+    "height": 1047,
     "variants": [
       480,
       960
@@ -445,6 +533,14 @@
       960
     ]
   },
+  "/images/work/welded-cylindrical-fabrication-in-fixture.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
   "/images/work/welded-enclosure-brushed-finish-side-view.jpg": {
     "width": 1600,
     "height": 1200,
@@ -464,6 +560,22 @@
   "/images/work/welded-metal-dome-frame-circular-base.jpg": {
     "width": 1597,
     "height": 1366,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/welded-pipe-assembly-bellows-in-fixture.jpg": {
+    "width": 1060,
+    "height": 630,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/welded-pipe-assembly-metal-bellows.jpg": {
+    "width": 1010,
+    "height": 660,
     "variants": [
       480,
       960
