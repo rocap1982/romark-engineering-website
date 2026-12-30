@@ -69,11 +69,7 @@ if (type === 'service' && service) {
     name: service.name,
     description: service.metaDescription,
     url: `${site}/${service.slug}/`,
-    provider: {
-      '@type': 'LocalBusiness',
-      '@id': `${site}/#business`,
-      name: 'Romark Engineering',
-    },
+    provider: { '@id': `${site}/#business` },
     areaServed: {
       '@type': 'Place',
       name: 'Essex, United Kingdom',
@@ -87,11 +83,7 @@ if (type === 'service' && service) {
     name: seoPage.title,
     description: seoPage.metaDescription,
     url: `${site}/${seoPage.slug}/`,
-    provider: {
-      '@type': 'LocalBusiness',
-      '@id': `${site}/#business`,
-      name: 'Romark Engineering',
-    },
+    provider: { '@id': `${site}/#business` },
     areaServed: seoPage.location
       ? { '@type': 'Place', name: `${seoPage.location}, United Kingdom` }
       : { '@type': 'Country', name: 'United Kingdom' },
@@ -119,6 +111,19 @@ if (type === 'service' && service) {
   jsonLd = {};
 }
 
+const parentService = service?.parent ? services.find((s) => s.slug === service.parent) : undefined;
+const breadcrumbs = [
+  ...(parentService ? [{ name: parentService.name, href: `/${parentService.slug}/` }] : []),
+  service ? { name: service.name, href: `/${service.slug}/` } : { name: seoPage!.title, href: `/${seoPage!.slug}/` },
+];
+
+// Each landing page is linked from the one service it is mainly about (its first related service).
+const landingPages = service
+  ? seoPages
+      .filter((p) => p.relatedServices[0] === service.slug)
+      .map((p) => ({ name: p.title, href: `/${p.slug}/` }))
+  : [];
+
 const title = type === 'service' && service ? service.metaTitle : seoPage!.metaTitle;
 const description = type === 'service' && service ? service.metaDescription : seoPage!.metaDescription;
 ---
@@ -128,6 +133,7 @@ const description = type === 'service' && service ? service.metaDescription : se
   description={description}
   ogType="website"
   jsonLd={jsonLd}
+  breadcrumbs={breadcrumbs}
 >
   {type === 'service' && service ? (
     <ServicePage
@@ -140,7 +146,8 @@ const description = type === 'service' && service ? service.metaDescription : se
       imageAlt={service.imageAlt}
       gallery={service.gallery}
       shortDescription={service.shortDescription}
-      parent={service.parent ? services.find((s) => s.slug === service.parent) : undefined}
+      parent={parentService}
+      landingPages={landingPages}
       subServices={services.filter((s) => (s as ServiceData).parent === service.slug)}
       partner={service.partner}
     />

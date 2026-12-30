@@ -3,13 +3,13 @@
     "slug": "laser-profiling",
     "name": "Laser Profiling",
     "shortDescription": "Precision laser cutting up to 5000 x 1500mm in 12mm steel, 12mm stainless and 10mm aluminium.",
-    "description": "Our Amada LC Alpha IV 4Kw CO2 laser provides precision laser cutting and profiling services for a wide range of materials. With a 5000 x 1500mm bed, we cut up to 12mm mild steel, 12mm stainless steel, and 10mm aluminium, maintaining tolerances as tight as +/- 0.1mm. From simple flat profiles to complex nested components, our laser cutting service delivers clean, accurate parts ready for the next stage of manufacture.",
+    "description": "Our Amada LC Alpha IV 4Kw CO2 laser provides precision laser cutting and profiling services for a wide range of materials. With a 5000 x 1500mm bed, we cut up to 12mm mild steel, 12mm stainless steel, and 10mm aluminium, to a tolerance of +/- 0.2mm. From simple flat profiles to complex nested components, our laser cutting service delivers clean, accurate parts ready for the next stage of manufacture.",
     "capabilities": [
       "5000 x 1500mm maximum sheet size",
       "Cuts mild steel up to 12mm thickness",
       "Cuts stainless steel up to 12mm thickness",
       "Cuts aluminium up to 10mm thickness",
-      "+/- 0.1mm cutting tolerances",
+      "+/- 0.2mm cutting tolerances",
       "Complex profile cutting and nesting",
       "Prototypes through to production volumes",
       "DXF and DWG file formats accepted"
@@ -31,7 +31,7 @@
     ],
     "image": "/images/work/roam-systems-cut-engraved-plaques.jpg",
     "metaTitle": "Laser Profiling & Cutting Services | Romark Engineering Essex",
-    "metaDescription": "Precision laser cutting in Essex. 5000x1500mm bed, 12mm steel, 12mm stainless, 10mm aluminium. +/- 0.1mm tolerances. ISO 9001 certified.",
+    "metaDescription": "Precision laser cutting in Essex. 5000x1500mm bed, 12mm steel, 12mm stainless, 10mm aluminium. +/- 0.2mm tolerances. ISO 9001 certified.",
     "order": 1,
     "imageAlt": "ROAM Systems cut and engraved metal plaques",
     "gallery": [

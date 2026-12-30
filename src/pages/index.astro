@@ -42,8 +42,8 @@ const services = [
 
 const strengths = [
   {
-    title: 'Precision Guaranteed',
-    description: 'Tolerances as tight as +/- 0.1mm with advanced CNC equipment and quality-controlled processes.',
+    title: 'Precision Cutting',
+    description: 'Laser cutting to +/- 0.2mm on sheets up to 5000 x 1500mm, with quality-controlled processes.',
     icon: 'precision',
   },
   {
@@ -52,7 +52,7 @@ const strengths = [
     icon: 'quality',
   },
   {
-    title: 'BS EN 1090 Certified',
+    title: 'BS EN 1090 Certified (EXC2)',
     description: 'Certified for structural steel and aluminium fabrication to European standards.',
     icon: 'certified',
   },
@@ -62,21 +62,22 @@ const strengths = [
     icon: 'scale',
   },
   {
-    title: 'Full In-House Capability',
-    description: 'Laser cutting, CNC machining, welding, pressing, and finishing — no subcontracting delays.',
+    title: 'One Workshop, One Order',
+    description: 'Laser cutting, folding, welding, CNC milling and finishing in our own workshop, with CNC turning by our sister company RJ Waller Engineering.',
     icon: 'inhouse',
   },
   {
     title: 'Industry Expertise',
-    description: 'Decades of experience serving automotive, power generation, and architectural sectors.',
+    description: 'Serving the automotive, power generation, and architectural sectors.',
     icon: 'expertise',
   },
 ];
 ---
 
 <Layout
-  title="Precision Engineering & Sheet Metal Fabrication, Stanford-le-Hope, Essex | Romark Engineering"
+  title="Sheet Metal Fabrication, Stanford-le-Hope, Essex | Romark"
   description="Precision engineering and sheet metal fabrication in Stanford-le-Hope, Essex. Laser cutting, CNC machining and welding. ISO 9001 and BS EN 1090 certified."
+  preloadImage="/images/warehouse-welder-960.webp"
 >
   <!-- Hero -->
   <Hero
@@ -87,7 +88,7 @@ const strengths = [
     secondaryCtaText="Our Services"
     secondaryCtaHref="#services"
     backgroundVideo="/videos/romark-banner.mp4"
-    posterImage="/images/warehouse-welder.jpg"
+    posterImage="/images/warehouse-welder-960.webp"
   />
 
   <!-- Services Section -->
@@ -145,7 +146,7 @@ const strengths = [
           Why Choose Romark Engineering
         </h2>
         <p class="text-romark-gray-300 max-w-2xl mx-auto text-lg">
-          Over decades of precision engineering excellence, backed by industry certifications and advanced equipment.
+          Certified quality, well-equipped workshop, and one point of contact from drawing to delivery.
         </p>
       </div>
 
@@ -157,7 +158,7 @@ const strengths = [
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
               </svg>
             </div>
-            <h3 class="font-heading font-bold text-lg mb-2">{item.title}</h3>
+            <h3 class="font-heading font-bold text-lg mb-2 text-white">{item.title}</h3>
             <p class="text-romark-gray-300 text-sm leading-relaxed">{item.description}</p>
           </div>
         ))}

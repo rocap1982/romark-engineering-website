@@ -1,4 +1,6 @@
 ---
+import Photo from './Photo.astro';
+
 interface Props {
   title: string;
   subtitle?: string;
@@ -46,7 +48,7 @@ const {
       </>
     ) : backgroundImage ? (
       <>
-        <img src={backgroundImage} alt="" class="absolute inset-0 w-full h-full object-cover" />
+        <Photo src={backgroundImage} alt="" fetchpriority="high" class="absolute inset-0 w-full h-full object-cover" />
         <div class="absolute inset-0 bg-romark-blue-dark/70"></div>
       </>
     ) : (

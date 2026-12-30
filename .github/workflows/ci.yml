@@ -24,6 +24,7 @@ jobs:
       - run: npm ci
       - run: npx astro check
       - run: npm run build
+      - run: node scripts/page-dates.mjs --check
       - name: Smoke-test the built server
         run: |
           node dist/server/entry.mjs & sleep 3

@@ -2,7 +2,7 @@
 doc_type: canonical_schema_contracts
 status: canonical
 created: 2026-03-16
-last_updated: 2026-03-16
+last_updated: 2026-12-30
 sprint_updated: "003"
 ---
 
@@ -99,6 +99,13 @@ Array of SEO landing page objects. Each page targets a specific keyword + locati
 **JSON-LD schemas**: Each SEO landing page generates two structured data schemas:
 - **Service** schema with `areaServed` — uses `Place` type for location-specific pages, `Country` type for general (non-location) pages.
 - **FAQPage** schema for pages that have FAQs (all current pages include FAQs).
+
+### Generated files: `src/data/page-dates.json`, `src/data/image-manifest.json`
+
+- `page-dates.json`: `{ "<path>": { date, hash } }`. Source of the sitemap's `lastmod`. The date moves only when the page's main text changes. Update with `npm run build && npm run dates`; CI fails if it is stale.
+- `image-manifest.json`: `{ "<image path>": { width, height, variants } }`. Read by `src/components/Photo.astro`. Update with `npm run images` after adding a photo.
+
+**All pages** carry the full `LocalBusiness` record (`/#business`); every page except the homepage also carries `BreadcrumbList`, matching the visible breadcrumb.
 
 ## API Contracts
 

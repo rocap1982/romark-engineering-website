@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Hero from '../components/Hero.astro';
+import Photo from '../components/Photo.astro';
 import equipmentData from '../data/equipment.json';
 
 const jsonLd = {
@@ -37,7 +38,8 @@ const categoryPhotos: Record<string, { caption: string; photos: { src: string; a
 
 <Layout
   title="Our Equipment | Romark Engineering"
-  description="Explore Romark Engineering's professional equipment including Amada lasers and press brakes, XYZ CNC machining centres, Harrison lathe, welding systems, metal finishing and CAD software. Full in-house capability in Essex."
+  description="Our workshop equipment in Essex: Amada laser and press brakes, XYZ and DMG Mori machining centres, welding, metal finishing, CAD and 3D scanning."
+  breadcrumbs={[{ name: 'Equipment', href: '/equipment/' }]}
   jsonLd={jsonLd}
 >
   <Hero
@@ -114,7 +116,7 @@ const categoryPhotos: Record<string, { caption: string; photos: { src: string; a
                 <div class="grid grid-cols-3 gap-2 md:gap-4">
                   {categoryPhotos[category.category].photos.map((photo) => (
                     <figure class="overflow-hidden rounded-lg bg-white shadow-sm">
-                      <img
+                      <Photo sizes="33vw"
                         src={photo.src}
                         alt={photo.alt}
                         loading="lazy"

@@ -6,6 +6,7 @@ interface Props {
   ogImage?: string;
   ogType?: string;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+  breadcrumbs?: { name: string; href: string }[];
 }
 
 const {
@@ -15,6 +16,7 @@ const {
   ogImage = '/images/og-default.jpg',
   ogType = 'website',
   jsonLd,
+  breadcrumbs = [],
 } = Astro.props;
 
 const site = Astro.site?.toString().replace(/\/$/, '') ?? 'https://romarkengineering.co.uk';
@@ -25,8 +27,11 @@ const localBusinessJsonLd = {
   '@type': 'LocalBusiness',
   '@id': `${site}/#business`,
   name: 'Romark Engineering',
+  legalName: 'Romark Engineering Ltd',
   description: 'Precision engineering and sheet metal fabrication services in Essex. ISO 9001 and BS EN 1090 certified.',
   url: site,
+  logo: `${site}/images/logo-romark.png`,
+  image: `${site}/images/warehouse-workshop.jpg`,
   telephone: '+441375673447',
   email: 'jobs@romarkengineering.com',
   address: {
@@ -36,11 +41,6 @@ const localBusinessJsonLd = {
     addressRegion: 'Essex',
     postalCode: 'SS17 0JE',
     addressCountry: 'GB',
-  },
-  geo: {
-    '@type': 'GeoCoordinates',
-    latitude: 51.5142,
-    longitude: 0.4213,
   },
   openingHoursSpecification: {
     '@type': 'OpeningHoursSpecification',
@@ -57,15 +57,30 @@ const localBusinessJsonLd = {
     {
       '@type': 'EducationalOccupationalCredential',
       credentialCategory: 'certification',
-      name: 'BS EN 1090',
+      name: 'BS EN 1090 Execution Class 2',
     },
   ],
-  sameAs: [],
 };
 
-const jsonLdItems: Record<string, unknown>[] = jsonLd
-  ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd])
-  : [localBusinessJsonLd];
+// Every page carries the full business record; page-specific items refer to it by @id.
+const jsonLdItems: Record<string, unknown>[] = [
+  localBusinessJsonLd,
+  ...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : []),
+  ...(breadcrumbs.length > 0
+    ? [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: breadcrumbs.map((b, i) => ({
+            '@type': 'ListItem',
+            position: i + 1,
+            name: b.name,
+            item: `${site}${b.href}`,
+          })),
+        },
+      ]
+    : []),
+];
 ---
 
 <!-- Primary Meta Tags -->

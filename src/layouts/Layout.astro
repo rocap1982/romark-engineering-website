@@ -1,6 +1,7 @@
 ---
 import SEO from '../components/SEO.astro';
 import Header from '../components/Header.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Footer from '../components/Footer.astro';
 import '../styles/global.css';
 // Self-hosted fonts (served from /_astro, no request to Google — see middleware CSP)
@@ -20,9 +21,14 @@ interface Props {
   ogImage?: string;
   ogType?: string;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+  /** Trail after Home, ending with this page. Leave out on the homepage. */
+  breadcrumbs?: { name: string; href: string }[];
+  /** Hero picture to fetch early */
+  preloadImage?: string;
 }
 
-const { title, description, canonical, ogImage, ogType, jsonLd } = Astro.props;
+const { title, description, canonical, ogImage, ogType, jsonLd, breadcrumbs, preloadImage } = Astro.props;
+const trail = breadcrumbs ? [{ name: 'Home', href: '/' }, ...breadcrumbs] : [];
 const gaId = import.meta.env.GA_MEASUREMENT_ID;
 ---
 
@@ -35,7 +41,9 @@ const gaId = import.meta.env.GA_MEASUREMENT_ID;
 
 
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    {preloadImage && <link rel="preload" as="image" href={preloadImage} fetchpriority="high" />}
 
     <!-- SEO -->
     <SEO
@@ -45,6 +53,7 @@ const gaId = import.meta.env.GA_MEASUREMENT_ID;
       ogImage={ogImage}
       ogType={ogType}
       jsonLd={jsonLd}
+      breadcrumbs={trail}
     />
 
     <!-- Google Analytics (GA4) -->
@@ -68,6 +77,7 @@ const gaId = import.meta.env.GA_MEASUREMENT_ID;
     <Header />
 
     <main id="main-content" class="flex-1">
+      {trail.length > 0 && <Breadcrumbs items={trail} />}
       <slot />
     </main>
 

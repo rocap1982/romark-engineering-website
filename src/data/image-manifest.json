@@ -1,0 +1,424 @@
+{
+  "/images/gallery-aluminium-panels.jpg": {
+    "width": 1920,
+    "height": 1434,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/gallery-cooker-unit.jpg": {
+    "width": 1920,
+    "height": 1434,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/gallery-kitchen-pod.jpg": {
+    "width": 1920,
+    "height": 1440,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/gallery-surface-finish.jpg": {
+    "width": 1920,
+    "height": 1440,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/hero-welding.jpg": {
+    "width": 1920,
+    "height": 1080,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-aluminium-angled-block.jpg": {
+    "width": 1512,
+    "height": 1411,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-aluminium-bearing-housings.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-aluminium-block-in-fixture.jpg": {
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-aluminium-brackets-plates.jpg": {
+    "width": 1600,
+    "height": 936,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-aluminium-clamp-block.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-aluminium-clevis-brackets.jpg": {
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-aluminium-housing-large.jpg": {
+    "width": 1600,
+    "height": 1493,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-aluminium-manifold-block.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-aluminium-pivot-block.jpg": {
+    "width": 1318,
+    "height": 1600,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-aluminium-pivot-blocks-pair.jpg": {
+    "width": 1512,
+    "height": 1452,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-aluminium-plates-brackets-set.jpg": {
+    "width": 925,
+    "height": 1600,
+    "variants": [
+      480
+    ]
+  },
+  "/images/machining/cnc-milled-stainless-steel-blocks-and-plate.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-stainless-steel-bored-blocks-profiled-plate.jpg": {
+    "width": 1600,
+    "height": 841,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-stainless-steel-parts-inspection.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-stainless-steel-slotted-blocks.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/turned-aluminium-bushes-batch.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/turned-aluminium-flanged-boss.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/turned-stainless-steel-clevis-studs.jpg": {
+    "width": 1600,
+    "height": 676,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/services/cnc-machining-2.jpg": {
+    "width": 1000,
+    "height": 800,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/services/cnc-machining.jpg": {
+    "width": 1000,
+    "height": 800,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/services/fabrication-and-welding.jpg": {
+    "width": 1000,
+    "height": 800,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/services/milling-2.jpg": {
+    "width": 1000,
+    "height": 800,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/services/milling.jpg": {
+    "width": 1000,
+    "height": 800,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/services/turning-2.jpg": {
+    "width": 1000,
+    "height": 800,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/services/turning.jpg": {
+    "width": 1000,
+    "height": 800,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/warehouse-press-brake.jpg": {
+    "width": 1920,
+    "height": 1282,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/warehouse-welder.jpg": {
+    "width": 1920,
+    "height": 1282,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/warehouse-workshop.jpg": {
+    "width": 1920,
+    "height": 1282,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/3d-scan-vs-cad-model-deviation-map.jpg": {
+    "width": 1160,
+    "height": 732,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/cad-3d-model-fabricated-assembly.jpg": {
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/fabricated-curved-counter-unit-brushed-finish.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/fabricated-curved-counter-unit-front-view.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/fabricated-folded-sheet-metal-cover-end-view.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/fabricated-long-folded-sheet-metal-covers.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/fabricated-louvre-panel.jpg": {
+    "width": 924,
+    "height": 1600,
+    "variants": [
+      480
+    ]
+  },
+  "/images/work/fabricated-louvre-panels-stacked.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/fabricated-sheet-metal-tray-corner-detail.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/folded-sheet-metal-brackets-hole-pattern.jpg": {
+    "width": 1250,
+    "height": 1600,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/folded-sheet-metal-channel-brackets.jpg": {
+    "width": 1125,
+    "height": 1600,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/folded-tapered-angle-section-end-view.jpg": {
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/folded-tapered-angle-section.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/powder-coated-vent-cowl-in-workshop.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/powder-coated-vent-cowl-mesh-sides.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/roam-systems-cut-engraved-plaques.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/slotted-interlocking-sheet-metal-fin-assembly-side-view.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/slotted-interlocking-sheet-metal-fin-assembly.jpg": {
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/welded-enclosure-brushed-finish-side-view.jpg": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/welded-enclosure-flanged-opening-brushed-finish.jpg": {
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      480,
+      960
+    ]
+  }
+}

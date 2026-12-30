@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Hero from '../components/Hero.astro';
+import Photo from '../components/Photo.astro';
 
 const galleryImages = [
   { src: '/images/warehouse-welder.jpg', alt: 'TIG welding on the fabrication bench at our Essex workshop' },
@@ -25,6 +26,7 @@ const galleryImages = [
 <Layout
   title="Gallery | Romark Engineering"
   description="View our gallery of precision engineering and sheet metal fabrication work. CNC machining, laser cutting, welding, and more from our Essex facility."
+  breadcrumbs={[{ name: 'Gallery', href: '/gallery/' }]}
 >
   <Hero
     title="Gallery"
@@ -53,7 +55,8 @@ const galleryImages = [
         {galleryImages.map((image) => (
           <div class="group relative overflow-hidden rounded-lg bg-romark-light border border-romark-gray-100">
             <div class="aspect-[4/3] overflow-hidden">
-              <img
+              <Photo
+                sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw"
                 src={image.src}
                 alt={image.alt}
                 class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"

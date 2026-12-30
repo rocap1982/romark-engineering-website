@@ -1,0 +1,22 @@
+---
+// <img> with real dimensions and small WebP copies for phones (scripts/make-image-variants.mjs).
+// A photo missing from the manifest still renders, just without the smaller copies.
+import type { HTMLAttributes } from 'astro/types';
+import manifest from '../data/image-manifest.json';
+
+interface Props extends HTMLAttributes<'img'> {
+  src: string;
+  alt: string;
+}
+
+const { src, alt, sizes = '100vw', ...rest } = Astro.props;
+const info = (manifest as Record<string, { width: number; height: number; variants: number[] }>)[src];
+const srcset = info
+  ? [
+      ...info.variants.map((w) => `${src.replace(/\.\w+$/, `-${w}.webp`)} ${w}w`),
+      `${src} ${info.width}w`,
+    ].join(', ')
+  : undefined;
+---
+
+<img src={src} alt={alt} srcset={srcset} sizes={srcset && sizes} width={info?.width} height={info?.height} {...rest} />

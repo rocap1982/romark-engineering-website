@@ -1,5 +1,6 @@
 ---
 import Hero from './Hero.astro';
+import Photo from './Photo.astro';
 
 interface Props {
   name: string;
@@ -13,6 +14,7 @@ interface Props {
   gallery?: { src: string; alt: string }[];
   parent?: { slug: string; name: string };
   subServices?: { slug: string; name: string; shortDescription: string }[];
+  landingPages?: { name: string; href: string }[];
   partner?: { name: string; url: string; email: string; text: string };
 }
 
@@ -28,6 +30,7 @@ const {
   gallery = [],
   parent,
   subServices = [],
+  landingPages = [],
   partner,
 } = Astro.props;
 ---
@@ -57,7 +60,8 @@ const {
       </div>
       <div class="relative">
         <div class="aspect-[4/3] rounded-lg overflow-hidden bg-romark-gray-100">
-          <img
+          <Photo
+            sizes="(min-width: 1024px) 600px, 100vw"
             src={image}
             alt={imageAlt ?? `${name} service at Romark Engineering`}
             class="w-full h-full object-cover"
@@ -192,7 +196,8 @@ const {
       <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
         {gallery.map((photo) => (
           <figure class="overflow-hidden rounded-lg bg-white shadow-sm">
-            <img
+            <Photo
+              sizes="(min-width: 1024px) 300px, (min-width: 768px) 33vw, 50vw"
               src={photo.src}
               alt={photo.alt}
               loading="lazy"
@@ -228,8 +233,22 @@ const {
   </section>
 )}
 
+<!-- Landing pages about this service -->
+{landingPages.length > 0 && (
+  <section data-shared class="pb-(--spacing-section) bg-romark-white">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h2 class="text-2xl font-heading font-bold text-romark-blue-dark mb-6">More About {name}</h2>
+      <ul class="flex flex-wrap justify-center gap-x-6 gap-y-3">
+        {landingPages.map((p) => (
+          <li><a href={p.href} class="inline-block py-1 font-semibold text-romark-blue underline hover:text-romark-orange">{p.name}</a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+)}
+
 <!-- CTA -->
-<section class="py-(--spacing-section) bg-romark-light">
+<section data-shared class="py-(--spacing-section) bg-romark-light">
   <div class="max-w-4xl mx-auto px-4 text-center">
     <div class="w-16 h-1 bg-romark-orange mx-auto mb-4"></div>
     <h2 class="text-3xl md:text-4xl font-heading font-bold text-romark-blue-dark mb-4">
