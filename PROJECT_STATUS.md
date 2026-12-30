@@ -51,7 +51,7 @@ This file is the **fastest way to resume work** with minimal context.
 - ~~Deployment~~ **DONE — the site is LIVE**: Railway project "Romark Engineering Website", custom domain `romarkengineering.co.uk`, `main` auto-deploys (verified 22/11/2026 via Railway deployments + domains). A merge to main changes what customers see.
 - Photo intake (22/11/2026): Rob drops photos from his iPhone into the `Website Photos` folder in his work OneDrive; a session reads them with the ms365 connector (`read_resource` saves the file to disk). iCloud is blocked by the cloud session network policy.
 - **SEO Phase 1 (merged to main 30/12/2026)**: breadcrumbs, full business record on every page, real sitemap dates, laser tolerance corrected to +/- 0.2mm (Rob), BS EN 1090 certificate number and EXC2, 14 unlinked landing pages now linked, smaller phone images, favicon, company number in footer
-- **Open questions for Rob**: registered office address (gov.uk requires it on the website); founding year, named people and history for /about-us/; evidence for CNC +/- 0.01mm, laser cutting copper and brass, and "coded welders"
+- **Open questions for Rob**: founding year, named people and history for /about-us/; evidence for CNC +/- 0.01mm, laser cutting copper and brass, and "coded welders"
 - engineeringessex.co.uk belongs to Safetech and cannot be redirected: out of scope
 - Google Analytics integration
 
