@@ -18,6 +18,8 @@ Rob, 22/11/2026: improving Google ranking is one of the site's main objectives. 
 - **Alt text**: one plain sentence saying what the photo shows: process, material, part, and the machine where known and true. Location at most once per page.
 - **Size**: 1600 px long edge, JPEG quality 80, EXIF (incl. GPS) stripped.
 - **After adding a photo**: run `npm run images` (replacing a photo: `npm run images -- <filename>`, or phones keep the old one), and show it with `src/components/Photo.astro`.
+- **Photos of Rob** (Rob, 30/12/2026): one on the whole site, in the Gallery workshop section (`warehouse-workshop.jpg`). Do not reuse the yellow-jacket shots elsewhere.
+- **Page banners** (Rob, 30/12/2026): every page uses the same looped workshop video, built into `src/components/Hero.astro`.
 - **Evidence only**: material, machine and process come from Rob or a document, never guessed. If not known, leave it out of the filename and alt text.
 
 Follow Google's own guidance (Search Central: image SEO, helpful content). Write for people first.

@@ -404,6 +404,22 @@
       960
     ]
   },
+  "/images/work/amada-laser-cutter-romark-workshop.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/amada-press-brake-romark-workshop.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      480,
+      960
+    ]
+  },
   "/images/work/black-fabricated-box-bolted-lid-flanged-pipe.jpg": {
     "width": 1510,
     "height": 1373,
@@ -789,6 +805,22 @@
   "/images/work/welded-sheet-metal-enclosure-in-progress.jpg": {
     "width": 1512,
     "height": 1401,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/welding-sheet-metal-in-workshop.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/work/welding-sparks-close-up.jpg": {
+    "width": 1280,
+    "height": 720,
     "variants": [
       480,
       960

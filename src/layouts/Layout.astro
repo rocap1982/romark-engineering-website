@@ -24,10 +24,9 @@ interface Props {
   /** Trail after Home, ending with this page. Leave out on the homepage. */
   breadcrumbs?: { name: string; href: string }[];
   /** Hero picture to fetch early */
-  preloadImage?: string;
 }
 
-const { title, description, canonical, ogImage, ogType, jsonLd, breadcrumbs, preloadImage } = Astro.props;
+const { title, description, canonical, ogImage, ogType, jsonLd, breadcrumbs } = Astro.props;
 const trail = breadcrumbs ? [{ name: 'Home', href: '/' }, ...breadcrumbs] : [];
 const gaId = import.meta.env.GA_MEASUREMENT_ID;
 ---
@@ -43,7 +42,6 @@ const gaId = import.meta.env.GA_MEASUREMENT_ID;
     <!-- Favicon -->
     <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    {preloadImage && <link rel="preload" as="image" href={preloadImage} fetchpriority="high" />}
 
     <!-- SEO -->
     <SEO
