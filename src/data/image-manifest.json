@@ -103,6 +103,13 @@
       960
     ]
   },
+  "/images/machining/cnc-milled-aluminium-double-lug-brackets-set-of-four.jpg": {
+    "width": 917,
+    "height": 554,
+    "variants": [
+      480
+    ]
+  },
   "/images/machining/cnc-milled-aluminium-housing-large.jpg": {
     "width": 1600,
     "height": 1493,
@@ -114,6 +121,14 @@
   "/images/machining/cnc-milled-aluminium-manifold-block.jpg": {
     "width": 1600,
     "height": 1200,
+    "variants": [
+      480,
+      960
+    ]
+  },
+  "/images/machining/cnc-milled-aluminium-mounting-plates-set-of-four.jpg": {
+    "width": 1039,
+    "height": 1039,
     "variants": [
       480,
       960
@@ -133,13 +148,6 @@
     "variants": [
       480,
       960
-    ]
-  },
-  "/images/machining/cnc-milled-aluminium-plates-brackets-set.jpg": {
-    "width": 925,
-    "height": 1600,
-    "variants": [
-      480
     ]
   },
   "/images/machining/cnc-milled-plate-tapped-bosses-countersunk-holes.jpg": {

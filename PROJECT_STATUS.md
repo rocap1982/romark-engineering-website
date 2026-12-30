@@ -40,6 +40,7 @@ This file is the **fastest way to resume work** with minimal context.
 - **Original WordPress site** (engineeringessex.co.uk): 35 pages (9 service, 6 core, ~20 SEO landing), good SEO rankings (#2 for several location-targeted keywords), Dec 2024: 12,212 impressions, 74 clicks, 215 sessions
 
 - **Photo update 30/12/2026 (approved by Rob, live)**: 16 machined-part photos on the Milling page, sheet metal canopy on Fabrication & Welding and Gallery, welded dome frame on Fabrication & Welding, laser etched panel on Laser Profiling (Philip Morris crest: Rob approved including it, no NDA), all seven stock photos removed from the site, XYZ 710 parts moved from Equipment to Gallery, three mislabelled Gallery photos corrected
+- **More milled parts 30/12/2026 (on branch, awaiting Rob's approval)**: mounting plates and double-lug brackets, straightened and cleaned up, on Milling and CNC Machining, replacing one cluttered photo. New standing rule: clean up every photo Rob sends (`.claude/rules/seo.md`)
 
 ### What's Next
 

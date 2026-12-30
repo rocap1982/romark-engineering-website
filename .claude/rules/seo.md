@@ -13,6 +13,7 @@ Rob, 22/11/2026: improving Google ranking is one of the site's main objectives. 
 
 ## Photos
 
+- **Clean up every photo Rob sends** (Rob, 30/12/2026), without being asked: rotate and straighten, crop tight to the work, correct the brightness, and remove background clutter. Crop or blur out customer names, drawings, screens and other companies' signs. Never alter the part itself (shape, finish, marks, colour). Look at the result before publishing.
 - **Filename**: lowercase, hyphens, describes the photo in search terms: `<process>-<material>-<part>.jpg`, e.g. `cnc-milled-stainless-steel-slotted-blocks.jpg`. No camera names (`IMG_4961`), no stuffing (no "essex" in every filename).
 - **Alt text**: one plain sentence saying what the photo shows: process, material, part, and the machine where known and true. Location at most once per page.
 - **Size**: 1600 px long edge, JPEG quality 80, EXIF (incl. GPS) stripped.
